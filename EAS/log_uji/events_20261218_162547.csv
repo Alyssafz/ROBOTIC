@@ -1,0 +1,17 @@
+t_s,event,class,conf,snapshot
+0.06,MUNCUL,person,0.93,snapshots/20261218_162547_0000.06_person.jpg
+5.12,MUNCUL,chair,0.36,snapshots/20261218_162547_0005.12_chair.jpg
+5.73,MUNCUL,frisbee,0.35,snapshots/20261218_162547_0005.73_frisbee.jpg
+5.86,MUNCUL,bird,0.79,snapshots/20261218_162547_0005.86_bird.jpg
+6.06,MUNCUL,skateboard,0.45,snapshots/20261218_162547_0006.06_skateboard.jpg
+6.53,MUNCUL,cell phone,0.44,snapshots/20261218_162547_0006.53_cell_phone.jpg
+6.59,BERHENTI,cell phone,0.31,snapshots/20261218_162547_0006.59_BERHENTI_cell_phone.jpg
+6.78,MUNCUL,bottle,0.41,snapshots/20261218_162547_0006.78_bottle.jpg
+7.12,MUNCUL,tennis racket,0.35,snapshots/20261218_162547_0007.12_tennis_racket.jpg
+7.12,MUNCUL,wine glass,0.25,snapshots/20261218_162547_0007.12_wine_glass.jpg
+8.13,MUNCUL,frisbee,0.38,snapshots/20261218_162547_0008.13_frisbee.jpg
+8.26,MUNCUL,skateboard,0.34,snapshots/20261218_162547_0008.26_skateboard.jpg
+8.45,MUNCUL,dog,0.42,snapshots/20261218_162547_0008.45_dog.jpg
+9.12,MUNCUL,tie,0.35,snapshots/20261218_162547_0009.12_tie.jpg
+9.33,MUNCUL,bottle,0.28,snapshots/20261218_162547_0009.33_bottle.jpg
+12.26,MAJU,,,
